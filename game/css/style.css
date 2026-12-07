@@ -1,0 +1,35 @@
+/* style.css — the page around the canvas. The game itself is drawn on canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0b0f14;
+  overflow: hidden;
+}
+
+#wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+#game {
+  display: block;
+  background: #2f7a33;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+}
+
+#error {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  right: 8px;
+  background: #7a1020;
+  color: #fff;
+  font: 14px system-ui, sans-serif;
+  padding: 8px 12px;
+  border-radius: 6px;
+  z-index: 10;
+}
